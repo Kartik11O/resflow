@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Resflow mark">
+  <defs>
+    <linearGradient id="mark-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181818"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="flow-grad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#f0ebe3" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#f0ebe3" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f0ebe3" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background (remove rect for transparent export) -->
+  <rect width="512" height="512" fill="#0a0a0a"/>
+
+  <!-- Orbit ring -->
+  <circle
+    cx="256"
+    cy="256"
+    r="198"
+    fill="none"
+    stroke="#52525b"
+    stroke-width="2"
+    stroke-dasharray="10 14"
+    stroke-linecap="round"
+    opacity="0.55"
+  />
+
+  <!-- Icon container -->
+  <rect
+    x="166"
+    y="166"
+    width="180"
+    height="180"
+    rx="38"
+    fill="url(#mark-bg)"
+    stroke="#f0ebe3"
+    stroke-width="2.5"
+    stroke-opacity="0.32"
+  />
+
+  <!-- R letterform -->
+  <path
+    fill="#f0ebe3"
+    d="M214 196h44c28 0 46 16 46 40 0 18-9 32-26 37l34 43h-36l-30-38h-28v38h-40V196zm40 62c14 0 22-7 22-18s-8-18-22-18h-28v36h28z"
+  />
+
+  <!-- Flow lines -->
+  <path
+    d="M318 302 C352 286 372 258 396 228"
+    fill="none"
+    stroke="url(#flow-grad)"
+    stroke-width="3.5"
+    stroke-linecap="round"
+  />
+  <path
+    d="M328 322 C368 304 388 272 412 242"
+    fill="none"
+    stroke="#a1a1aa"
+    stroke-width="2"
+    stroke-linecap="round"
+    opacity="0.55"
+  />
+  <path
+    d="M308 338 C344 328 364 308 384 288"
+    fill="none"
+    stroke="#71717a"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    opacity="0.4"
+  />
+</svg>

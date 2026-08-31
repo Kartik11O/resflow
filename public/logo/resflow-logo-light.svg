@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" role="img" aria-label="Resflow logo for light backgrounds">
+  <defs>
+    <linearGradient id="logo-mark-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f4f5"/>
+    </linearGradient>
+    <linearGradient id="logo-flow-light" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#0a0a0a" stop-opacity="0.15"/>
+      <stop offset="55%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(8, 8) scale(0.21875)">
+    <circle
+      cx="256"
+      cy="256"
+      r="198"
+      fill="none"
+      stroke="#a1a1aa"
+      stroke-width="2"
+      stroke-dasharray="10 14"
+      stroke-linecap="round"
+      opacity="0.65"
+    />
+    <rect
+      x="166"
+      y="166"
+      width="180"
+      height="180"
+      rx="38"
+      fill="url(#logo-mark-bg-light)"
+      stroke="#0a0a0a"
+      stroke-width="2.5"
+      stroke-opacity="0.18"
+    />
+    <path
+      fill="#0a0a0a"
+      d="M214 196h44c28 0 46 16 46 40 0 18-9 32-26 37l34 43h-36l-30-38h-28v38h-40V196zm40 62c14 0 22-7 22-18s-8-18-22-18h-28v36h28z"
+    />
+    <path
+      d="M318 302 C352 286 372 258 396 228"
+      fill="none"
+      stroke="url(#logo-flow-light)"
+      stroke-width="3.5"
+      stroke-linecap="round"
+    />
+    <path
+      d="M328 322 C368 304 388 272 412 242"
+      fill="none"
+      stroke="#71717a"
+      stroke-width="2"
+      stroke-linecap="round"
+      opacity="0.55"
+    />
+  </g>
+
+  <text
+    x="132"
+    y="78"
+    fill="#0a0a0a"
+    font-family="'Bebas Neue', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    font-size="64"
+    font-weight="400"
+    letter-spacing="6"
+  >RESFLOW</text>
+
+  <text
+    x="134"
+    y="104"
+    fill="#52525b"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="11"
+    font-weight="500"
+    letter-spacing="4.5"
+  >DESIGN � DEVELOP � FLOW</text>
+</svg>
