@@ -18,7 +18,7 @@ import { createPageMetadata } from "@/lib/seo";
 import { HomeJsonLd } from "@/components/seo/json-ld";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Resflow | Web Design, Wix & Next.js Development Studio",
+  title: "Resflow — Web Design, Wix & Next.js Development Studio",
   absoluteTitle: true,
   description:
     "Resflow — official website at resflow.in. Custom Wix and Next.js web design, development, SEO, and launch for salons, startups, and brands worldwide.",

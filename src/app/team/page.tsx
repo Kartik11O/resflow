@@ -9,7 +9,7 @@ import { createPageMetadata } from "@/lib/seo";
 import { teamPages } from "@/lib/team-pages";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Team — Vibhu, Raghav, Harshal & Amrit",
+  title: "Meet the Team",
   description:
     "Meet the Resflow team: Vibhu Shrivastava (CEO & Founder), Raghav Shrivastava (Co-founder & COO), Harshal Pandav (UI/UX), and Amrit Bera (SEO).",
   path: "/team",

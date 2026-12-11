@@ -7,9 +7,10 @@ import { ContactCta, PageFrame, PageHero } from "@/components/seo/page-frame";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Contact & NAP Listing",
+  title: "Contact Resflow",
+  absoluteTitle: true,
   description:
-    "Contact Resflow in New Delhi, India. Official NAP: Resflow, New Delhi, Delhi, India. Email hello@resflow.studio.",
+    "Contact Resflow in New Delhi, India. Official NAP: Resflow, New Delhi, Delhi, India. Email resflow.design@gmail.com.",
   path: "/contact",
   keywords: [
     "Resflow contact",
@@ -18,7 +19,7 @@ export const metadata: Metadata = createPageMetadata({
     "Resflow NAP",
     "Resflow India",
     "hire Resflow",
-    "hello@resflow.studio",
+    "resflow.design@gmail.com",
   ],
 });
 

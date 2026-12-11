@@ -1,7 +1,7 @@
 import { faqs, services, siteConfig, teamGroups, testimonials } from "@/lib/data";
 import { nap, napPostalAddress } from "@/lib/nap";
 import { projectPages, servicePages } from "@/lib/seo-pages";
-import { servicePath, teamPath, workPath } from "@/lib/routes";
+import { marketingNav, servicePath, teamPath, workPath } from "@/lib/routes";
 import { brandLogoPath, siteUrl } from "@/lib/seo";
 import { getTeamPage, teamPages } from "@/lib/team-pages";
 
@@ -128,12 +128,29 @@ export function websiteNode() {
     publisher: { "@id": `${siteUrl}/#organization` },
     inLanguage: "en-US",
     significantLink: [
+      `${siteUrl}/about`,
       `${siteUrl}/services`,
       `${siteUrl}/work`,
       `${siteUrl}/team`,
       `${siteUrl}/faq`,
+      `${siteUrl}/contact`,
       `${siteUrl}/llms.txt`,
     ],
+  };
+}
+
+/** Signals the primary nav pages to Google as sitelink candidates. */
+export function siteNavigationSchema() {
+  return {
+    "@type": "ItemList",
+    name: "Main Navigation",
+    description: "Primary pages of the Resflow website",
+    itemListElement: marketingNav.map((item, index) => ({
+      "@type": "SiteNavigationElement",
+      position: index + 1,
+      name: item.label,
+      url: `${siteUrl}${item.href}`,
+    })),
   };
 }
 
@@ -154,7 +171,7 @@ export function SiteJsonLd() {
     <JsonLdScript
       data={{
         "@context": "https://schema.org",
-        "@graph": [organizationNode(), websiteNode()],
+        "@graph": [organizationNode(), websiteNode(), siteNavigationSchema()],
       }}
     />
   );

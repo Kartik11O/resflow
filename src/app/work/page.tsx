@@ -9,9 +9,10 @@ import { createPageMetadata, siteUrl } from "@/lib/seo";
 import { projectPages } from "@/lib/seo-pages";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Work & Case Studies",
+  title: "Work",
+  absoluteTitle: true,
   description:
-    "Selected Resflow projects: Wix Studio salon sites, Next.js portfolios, headless commerce, and product interfaces.",
+    "Resflow work — Wix Studio salon sites, Next.js portfolios, headless commerce, and product interfaces.",
   path: "/work",
   keywords: ["Resflow portfolio", "Wix case study", "Next.js case study"],
 });

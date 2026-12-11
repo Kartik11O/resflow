@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageFrame, PageHero } from "@/components/seo/page-frame";
+import { siteConfig } from "@/lib/data";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
@@ -32,8 +33,8 @@ export default function PrivacyPage() {
         </p>
         <p>
           Questions:{" "}
-          <a href="mailto:hello@resflow.studio" className="text-zinc-200 underline-offset-4 hover:underline">
-            hello@resflow.studio
+          <a href={`mailto:${siteConfig.email}`} className="text-zinc-200 underline-offset-4 hover:underline">
+            {siteConfig.email}
           </a>
           .
         </p>

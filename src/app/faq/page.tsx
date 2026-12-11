@@ -6,9 +6,10 @@ import { radiusCard } from "@/lib/responsive";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "FAQ — Wix, Next.js & SEO",
+  title: "FAQ",
+  absoluteTitle: true,
   description:
-    "Answers from Resflow: Wix vs custom code, what a Wix project includes, launch timelines, SEO, and migrations.",
+    "Resflow FAQ — Wix vs custom code, project scope, timelines, SEO, and migrations.",
   path: "/faq",
   keywords: ["Wix vs Next.js", "Wix website cost time", "website SEO included"],
 });

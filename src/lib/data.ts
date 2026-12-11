@@ -5,7 +5,7 @@ export const siteConfig = {
   companyUrl: "https://resflow.in",
   location: "New Delhi, Delhi, India",
   available: true,
-  email: "hello@resflow.studio",
+  email: "resflow.design@gmail.com",
   logoPath: "/icon",
   tagline:
     "We build websites that flow — custom Next.js, React, and Wix sites with design, development, SEO, and launch for brands worldwide.",

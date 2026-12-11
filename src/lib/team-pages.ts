@@ -125,7 +125,7 @@ const teamCopy: Record<string, TeamCopy> = {
       {
         question: "How do I contact Raghav Shrivastava at Resflow?",
         answer:
-          "Write to hello@resflow.studio and mention Raghav Shrivastava, or start a project on the Resflow contact page. The studio replies in one business day.",
+          "Write to resflow.design@gmail.com and mention Raghav Shrivastava, or start a project on the Resflow contact page. The studio replies in one business day.",
       },
     ],
     keywords: [

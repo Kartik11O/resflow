@@ -9,9 +9,10 @@ import { createPageMetadata, siteUrl } from "@/lib/seo";
 import { servicePages } from "@/lib/seo-pages";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Web Design, Wix & Next.js Services",
+  title: "Services",
+  absoluteTitle: true,
   description:
-    "Resflow services: brand and UI design, custom Next.js development, Wix Studio and Velo sites, motion, and launch — one studio from first call to production.",
+    "Resflow services — brand and UI design, Next.js development, Wix Studio & Velo, motion, SEO, and launch from first call to production.",
   path: "/services",
   keywords: ["web design services", "Wix website agency", "Next.js development services"],
 });

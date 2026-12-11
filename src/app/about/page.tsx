@@ -9,9 +9,10 @@ import { radiusCard } from "@/lib/responsive";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "About the Studio",
+  title: "About Resflow",
+  absoluteTitle: true,
   description:
-    "Resflow is a remote web design and development studio. We build custom Next.js and Wix websites with design, SEO, and launch for brands worldwide.",
+    "About Resflow — a New Delhi–based web design studio building custom Next.js and Wix sites with SEO and launch support for brands worldwide.",
   path: "/about",
   keywords: [
     "about Resflow",
