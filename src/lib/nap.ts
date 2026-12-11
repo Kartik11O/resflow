@@ -10,7 +10,7 @@ export const nap = {
   postalCode: "",
   addressCountry: "IN",
   addressCountryName: "India",
-  telephone: "",
+  telephone: "" as string,
   email: siteConfig.email,
   url: siteUrl,
   hoursLabel: "Monday–Friday, 10:00–19:00 IST",
