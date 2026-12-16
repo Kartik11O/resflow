@@ -63,7 +63,7 @@ export default async function WorkDetailPage({ params }: Props) {
         <div className={`relative aspect-[16/8] overflow-hidden ${radiusCard} border border-zinc-800`}>
           <Image
             src={page.image}
-            alt={`${page.title} website by Resflow`}
+            alt={`Screenshot of the ${page.title} website — Resflow project for Aesken`}
             fill
             className="object-cover"
             sizes="100vw"

@@ -3,7 +3,7 @@ import { indexableSeoPaths } from "@/lib/seo-pages";
 import { siteUrl } from "@/lib/seo";
 
 /** Update this date when doing a significant content or structure change. */
-const SITE_LAST_MODIFIED = new Date("2026-12-16T00:00:00.000Z");
+const SITE_LAST_MODIFIED = new Date("2026-12-16T12:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return indexableSeoPaths.map((entry) => ({
