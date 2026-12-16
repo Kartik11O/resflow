@@ -52,6 +52,13 @@ export const seoKeywords = [
   "Wix CMS development",
   "Wix to Next.js migration",
   "hair salon Wix website",
+  "booking system development",
+  "custom software development",
+  "business automation",
+  "digital solutions",
+  "salon booking software",
+  "Aesken web development",
+  "website design Germany",
   "Vibhu Shrivastava",
   "Vibhu Shrivastava Resflow",
   "Raghav Shrivastava",
@@ -67,7 +74,7 @@ export const seoKeywords = [
 
 export const defaultTitle = "Resflow — Official Site | Web Design, Wix & Next.js Studio";
 export const defaultDescription =
-  "Resflow (resflow.in) is a web design and development studio building SEO-ready Wix and Next.js websites — custom design, Velo, React, and launch for brands worldwide.";
+  "Resflow (resflow.in) — web design, website development, booking systems, and custom software for agencies and brands. See Aesken salon and studio projects we have shipped live.";
 
 export const brandLogoPath = "/logo/resflow-mark-transparent.svg";
 

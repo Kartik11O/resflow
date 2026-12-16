@@ -12,9 +12,15 @@ export const metadata: Metadata = createPageMetadata({
   title: "Work",
   absoluteTitle: true,
   description:
-    "Resflow work — Wix Studio salon sites, Next.js portfolios, headless commerce, and product interfaces.",
+    "Resflow work for Aesken clients — web design, website development, booking system development, and custom software for salons and brands in Germany.",
   path: "/work",
-  keywords: ["Resflow portfolio", "Wix case study", "Next.js case study"],
+  keywords: [
+    "Resflow portfolio",
+    "Aesken agency",
+    "salon booking software",
+    "custom booking application",
+    "Wix salon website",
+  ],
 });
 
 export default function WorkIndexPage() {
@@ -23,7 +29,7 @@ export default function WorkIndexPage() {
       <PageJsonLd
         path="/work"
         name="Work & Case Studies"
-        description="Selected Resflow projects across Wix, Next.js, commerce, and product."
+        description="Resflow projects for Aesken clients: salon booking software, custom applications, and website design."
         crumbs={[
           { name: "Resflow", path: "/" },
           { name: "Work", path: "/work" },
@@ -44,7 +50,7 @@ export default function WorkIndexPage() {
       <PageHero
         eyebrow="Selected projects"
         title="Our work"
-        description="Recent launches across beauty, fintech, architecture, commerce, and healthcare."
+        description="Salon booking systems, custom software, and website design we shipped with Aesken for clients in Germany and beyond."
         crumbs={[
           { name: "Home", href: "/" },
           { name: "Work", href: "/work" },

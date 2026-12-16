@@ -79,24 +79,30 @@ export function Projects() {
             </motion.div>
 
             <div className="relative mt-6 flex gap-4">
-              <motion.a
-                href={project.github}
-                whileHover={{ x: 3, color: "#ffffff" }}
-                className="flex items-center gap-1.5 text-sm text-zinc-400"
-                aria-label={`Open ${project.title} GitHub repository`}
-              >
-                <FolderGit2 size={16} />
-                GitHub
-              </motion.a>
-              <motion.a
-                href={project.demo}
-                whileHover={{ x: 3, color: "#ffffff" }}
-                className="flex items-center gap-1.5 text-sm text-zinc-400"
-                aria-label={`Open ${project.title} live demo`}
-              >
-                <ExternalLink size={16} />
-                Live Demo
-              </motion.a>
+              {project.github ? (
+                <motion.a
+                  href={project.github}
+                  whileHover={{ x: 3, color: "#ffffff" }}
+                  className="flex items-center gap-1.5 text-sm text-zinc-400"
+                  aria-label={`Open ${project.title} GitHub repository`}
+                >
+                  <FolderGit2 size={16} />
+                  GitHub
+                </motion.a>
+              ) : null}
+              {project.demo ? (
+                <motion.a
+                  href={project.demo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ x: 3, color: "#ffffff" }}
+                  className="flex items-center gap-1.5 text-sm text-zinc-400"
+                  aria-label={`Open ${project.title} live site`}
+                >
+                  <ExternalLink size={16} />
+                  Live site
+                </motion.a>
+              ) : null}
             </div>
           </motion.article>
         ))}

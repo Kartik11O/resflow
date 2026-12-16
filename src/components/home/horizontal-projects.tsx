@@ -142,20 +142,26 @@ function ProjectTile({
         </h3>
         <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-zinc-500">{project.desc}</p>
         <div className="mt-5 flex gap-5 border-t border-zinc-800 pt-5">
-          <a
-            href={project.github}
-            className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-zinc-500 transition-colors hover:text-white"
-          >
-            <FolderGit2 size={14} />
-            Code
-          </a>
-          <a
-            href={project.demo}
-            className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-zinc-500 transition-colors hover:text-white"
-          >
-            <ExternalLink size={14} />
-            Live
-          </a>
+          {project.github ? (
+            <a
+              href={project.github}
+              className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-zinc-500 transition-colors hover:text-white"
+            >
+              <FolderGit2 size={14} />
+              Code
+            </a>
+          ) : null}
+          {project.demo ? (
+            <a
+              href={project.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-wider text-zinc-500 transition-colors hover:text-white"
+            >
+              <ExternalLink size={14} />
+              Live
+            </a>
+          ) : null}
         </div>
       </div>
     </>

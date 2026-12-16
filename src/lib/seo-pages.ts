@@ -185,60 +185,82 @@ const serviceCopy: Record<string, Omit<ServicePage, keyof (typeof services)[numb
 };
 
 const projectCopy: Record<string, Omit<ProjectPage, keyof (typeof projects)[number]>> = {
-  "bloom-salon": {
-    seoTitle: "Bloom Salon — Wix Studio Case Study",
+  "eva-kraus-masterstylist": {
+    seoTitle: "Eva Kraus Masterstylist — Salon Website & Booking",
     seoDescription:
-      "Wix Studio website for Bloom Salon: online booking, service menus, gallery, and local SEO by Resflow.",
+      "Resflow delivered website design, booking system development, and SEO for Eva Kraus Masterstylist (Aesken client) in Erlangen.",
     challenge:
-      "A hair salon needed a site clients could book from on their phone — without looking like a generic booking template.",
+      "A master stylist needed a professional web presence where clients could browse services and book online without a patchwork of links.",
     approach:
-      "We built in Wix Studio with Wix Bookings, a service menu CMS, and a gallery. Local SEO (title, NAP, service pages) was part of the first ship, not a later add-on.",
+      "We combined website development on Wix Studio with booking flows, service landing pages, and on-page SEO so local search could find each treatment.",
     outcome:
-      "A live booking flow, a brand that photographs well, and pages that can rank for salon + city searches.",
+      "A live salon site with scheduling built in — a digital solution the team can run day to day without developer help.",
   },
-  "lumina-finance": {
-    seoTitle: "Lumina Finance — Dashboard Case Study",
+  "beauty-atelier-adelsdorf": {
+    seoTitle: "Beauty Atelier Adelsdorf — Beauty Salon Website",
     seoDescription:
-      "Real-time fintech dashboard by Resflow — dark mode, motion, and a modular React design system.",
+      "Web design and booking software for Beauty Atelier Adelsdorf — delivered by Resflow for Aesken agency clients.",
     challenge:
-      "A finance product needed a dense dashboard that still felt calm and readable after dark.",
+      "The atelier needed a site that matched its brand and let guests book treatments without phone tag.",
     approach:
-      "We designed a modular system in React and Tailwind, then added restrained motion so status changes are obvious without noise.",
+      "Web design focused on photography and services, plus booking system development tied to the salon’s real availability.",
     outcome:
-      "A dark-mode interface teams can extend, with components that stay consistent as new charts land.",
+      "A cohesive beauty website with appointments online and room to grow content as services change.",
   },
-  "arc-studio": {
-    seoTitle: "Arc Studio — Next.js Portfolio Case Study",
+  "aesthetics-hoechstadt": {
+    seoTitle: "Aesthetics Höchstadt — Custom Booking Application",
     seoDescription:
-      "Architecture portfolio by Resflow — Next.js, CMS content, and GSAP scroll storytelling.",
+      "Custom software development and booking application for Aesthetics Höchstadt — business automation by Resflow for Aesken.",
     challenge:
-      "An architecture practice needed a portfolio that felt cinematic without hiding the work behind a splash.",
+      "Standard widgets were not enough — the salon needed a booking experience shaped around its aesthetics treatments and workflow.",
     approach:
-      "Next.js for SEO-friendly project pages, a CMS for case studies, and GSAP for scroll beats that still leave copy in the HTML.",
+      "Custom booking application development with business automation: scheduling logic, service structure, and a site that supports the app.",
     outcome:
-      "Project URLs that can rank, plus a homepage sequence that presents the practice on first visit.",
+      "A tailored booking system and website that work together as one digital solution for staff and clients.",
   },
-  "pulse-commerce": {
-    seoTitle: "Pulse Commerce — Headless Storefront",
+  raykey: {
+    seoTitle: "Raykey — Website Design & Development",
     seoDescription:
-      "Headless commerce site by Resflow — Next.js, Stripe checkout, inventory sync, and admin tooling.",
+      "Website design and development for Raykey by Resflow — SEO-ready pages delivered for an Aesken agency client.",
     challenge:
-      "A retailer wanted a storefront that felt like a brand site, not a default theme, with reliable checkout.",
+      "Raykey needed a site that explained the offer clearly and loaded well on mobile — not a generic one-pager.",
     approach:
-      "Headless Next.js front end, Stripe for payment, and inventory sync so merchandising does not live in two places.",
+      "Structured web design, semantic page hierarchy, and website development with metadata and performance in scope from day one.",
     outcome:
-      "A faster storefront and an admin path that does not require a developer for routine catalog updates.",
+      "A published brand site that supports marketing and search without a separate “SEO phase” after launch.",
   },
-  "nova-health": {
-    seoTitle: "Nova Health — Patient Booking Case Study",
+  "oro-video": {
+    seoTitle: "ORO Video — Wix Studio Website",
     seoDescription:
-      "Accessible patient booking flow by Resflow — React, Node.js, and HIPAA-conscious architecture.",
+      "Wix Studio website design for ORO Video — visual storytelling and CMS pages by Resflow (Aesken client work).",
     challenge:
-      "A clinic needed booking that worked with assistive tech and did not treat health data casually.",
+      "A video production brand needed a site that felt cinematic but stayed easy for the team to update.",
     approach:
-      "Accessibility-first UI in React, a Node API, and an architecture that keeps sensitive fields off the marketing stack.",
+      "Website design in Wix Studio: layout, typography, and showreel-friendly sections with a CMS the client owns.",
     outcome:
-      "A booking path patients can complete on a phone, with a clearer handoff into the clinic’s ops tools.",
+      "A polished digital showcase that matches the quality of the work on screen.",
+  },
+  kuhnlegold: {
+    seoTitle: "Kuhnle Gold — Jewellery Brand Website",
+    seoDescription:
+      "Website development for Kuhnle Gold — premium web design and digital presence by Resflow for Aesken.",
+    challenge:
+      "A gold and jewellery brand needed trust, clarity, and a premium feel on every device.",
+    approach:
+      "Web design with careful hierarchy, photography-led sections, and website development tuned for speed and SEO basics.",
+    outcome:
+      "A live site that presents the collection with the same care as the in-store experience.",
+  },
+  "cycleique-studio": {
+    seoTitle: "Cycleique Studio — Fitness Brand Website",
+    seoDescription:
+      "Website design and development for Cycleique cycling studio — digital solutions and SEO by Resflow (Aesken).",
+    challenge:
+      "A studio brand needed classes, pricing, and story in one place — inviting for newcomers, clear for members.",
+    approach:
+      "Full website development with brand-led web design, structured service pages, and hooks for future automation.",
+    outcome:
+      "A studio site that supports discovery and bookings and can grow with new classes and locations.",
   },
 };
 

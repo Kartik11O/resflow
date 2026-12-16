@@ -86,7 +86,21 @@ export default async function WorkDetailPage({ params }: Props) {
 
         <p className="text-sm text-zinc-500">
           Stack: {page.tech.join(" · ")} · {page.year}
+          {"client" in page && typeof page.client === "string" ? ` · Delivered via ${page.client}` : null}
         </p>
+
+        {page.demo ? (
+          <p>
+            <a
+              href={page.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex text-sm font-medium text-zinc-300 underline-offset-4 hover:text-white hover:underline"
+            >
+              View live site
+            </a>
+          </p>
+        ) : null}
 
         <p className="text-sm text-zinc-500">
           Looking for a similar build? See{" "}
